@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegistrationForm</title>
+</head>
+<body>
+    <fieldset style="border: 3px solid black;width: fit-content;">
+        <legend style="font-size: 50px;color: white;background-color: darkblue;">RegistrationForm</legend>
+        <form action="" style="text-align: center;">
+            <input type="text" name="FirstName" id="firstname_inputbox" placeholder="FirstName" style="font-size: 25px;"  minlength="1" maxlength="20" autofocus required><sup style="color: red; font-size: 25px;">*</sup>
+            <br>
+            <input type="text" name="LastName" id="lastname_inputbox" placeholder="LastName" style="font-size: 25px;"  minlength="1" maxlength="20" autofocus required><sup style="color: red;font-size: 25px;">*</sup>
+            <br>
+            <input type="tel" name="MobileNumber" id="mobile_number_inputbox" placeholder="MobileNumber" style="font-size: 25px;" minlength="10" maxlength="10" autofocus required><sup style="color: red; font-size: 25px;">*</sup>
+            <br>
+            <input type="number" name="AadharNumber" id="aadhar_number_inputbox" placeholder="AadharNumber" style="font-size: 25px; " value="123456789123" readonly autofocus required><sup style="color: red; font-size: 25px;">*</sup>
+            <br>
+            <input type="text" name="PANCardNumber" id="pancard_number_inputbox" placeholder="PANCardNumber" style="font-size: 25px;"autofocus required ><sup style="color: red; font-size: 25px;">*</sup>
+            <br>
+            <label for="otp_inputboxes" style="font-size: 25px;">EnterOTP</label>
+            <input type="text" name="OTP" id="otp_inputboxes" style="font-size: 25px; width: 20px; text-align: center;" autofocus minlength="1" maxlength="1">
+            <input type="text" name="OTP" id="otp_inputboxes" style="font-size: 25px; width: 20px; text-align: center;" autofocus minlength="1" maxlength="1">
+            <input type="text" name="OTP" id="otp_inputboxes" style="font-size: 25px; width: 20px; text-align: center;" autofocus minlength="1" maxlength="1">
+            <input type="text" name="OTP" id="otp_inputboxes" style="font-size: 25px; width: 20px; text-align: center;" autofocus minlength="1" maxlength="1">
+            <input type="text" name="OTP" id="otp_inputboxes" style="font-size: 25px; width: 20px; text-align: center;" autofocus minlength="1" maxlength="1">
+            <input type="text" name="OTP" id="otp_inputboxes" style="font-size: 25px; width: 20px; text-align: center;" autofocus minlength="1" maxlength="1">
+            <br>
+            <input type="submit" value="ValidateOTP" style="font-size: 30px;border-radius: 30px;background-color: gray;outline: none;border: none;cursor: pointer;" disabled>
+            <br><br>
+            <input type="time" name="Time" id="time_picker" style="font-size: 25px;" min="08:00" max="18:00">
+            <br>
+            <input type="date" name="Date" id="date_picker" style="font-size: 25px;" min="2025-07-06" max="2025-07-12">
+            <br>
+            <input type="number" name="Age" id="age_inputbox" style="font-size: 25px;" placeholder="Age" min="18" max="">
+            <br><br>
+            <textarea name="Adress" id="adress_inputbox" placeholder="Adress" style="font-size: 25px;resize: none;background-color: gray;outline: none;border: none;border-radius: 10px;" cols="25px" rows="5"></textarea>
+            <br><br>
+            <!-- dropdown list -->
+             <select name="City" id="city_dropdown_list" style="font-size: 25px;">
+                <option>--SelectCity--</option>
+                    <optgroup label="AndhraPradesh">
+                    <option>Srikakulam</option>
+                    <option>Vishakapatnam</option>
+                    <option>Vijayawada</option>
+                </optgroup>
+                <optgroup label="Telangana">
+                    <option>Warngal</option>
+                    <option>Hydrabad</option>
+                    <option>HitechCity</option>
+                </optgroup>
+                <optgroup label="Tamilnadu">
+                    <option>Coimbatore</option>
+                    <option>Chennai</option>
+                    <option>Pondicherry</option>
+                </optgroup>
+             </select>
+             <br><br>
+             <input type="text" name="Course" id="course_inputbox" placeholder="Course" style="font-size: 25px;" list="course_data_list">
+             <!-- data list -->
+              <datalist id="course_data_list">
+                <option>MachineLearning</option>
+                <option>ArtifialIntelligence</option>
+                <option>DataScience</option>
+                <option>CoreJava</option>
+                <option>CorePython</option>
+              </datalist>
+              <br><br>
+              <input type="submit" value="Register" style="font-size: 30px; outline: none;border: none;background-color: darkblue;color: white;border-radius: 30px;cursor: pointer;">
+            <input type="reset" value="Cancel" style="font-size: 30px; outline: none;border: none;background-color: darkblue;color: white;border-radius: 30px;cursor: pointer;">
+        </form>
+    </fieldset>
+</body>
+</html>
